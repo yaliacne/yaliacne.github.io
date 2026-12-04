@@ -1,0 +1,709 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>bbc顶级媚黑 - 城市生活方式深度观察 | 黑胶文化工作室</title>
+<meta name="description" content="bbc顶级媚黑是一个聚焦黑胶唱片与黑人音乐文化的城市生活方式品牌，用深度内容与线下空间连接音乐爱好者，记录属于黑胶的慢生活美学。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#134b3e;
+  --accent:#d98a3d;
+  --accent-soft:#f3e0c9;
+  --ink:#1c2521;
+  --ink-soft:#4a5650;
+  --bg:#f6f4ef;
+  --card:#ffffff;
+  --line:#e1ddd2;
+  --radius:16px;
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{line-height:1.3;letter-spacing:.01em}
+h2{font-size:clamp(1.45rem,2.6vw,2.1rem);margin-bottom:.9rem}
+h3{font-size:clamp(1.1rem,1.7vw,1.3rem);margin-bottom:.5rem}
+p{margin-bottom:.9rem;color:var(--ink-soft)}
+.section{padding:clamp(2.6rem,6vw,4.5rem) 0}
+.section:nth-child(even){background:#fbfaf6}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;
+  color:var(--brand);font-weight:700;text-transform:uppercase;
+  margin-bottom:.6rem;
+}
+
+/* ---------- header ---------- */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,244,239,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.8rem 0;
+}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;color:var(--ink)}
+.logo-mark{
+  width:34px;height:34px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--accent),var(--brand) 70%);
+  box-shadow:inset 0 0 0 3px rgba(255,255,255,.5);
+  flex:none;
+}
+.nav-links{display:flex;list-style:none;gap:1.4rem;font-size:.94rem;font-weight:600}
+.nav-links a{color:var(--ink-soft);position:relative;padding:.2rem 0}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;
+  background:var(--accent);transition:width .25s;
+}
+.nav-links a:hover::after,.nav-links a:focus-visible::after{width:100%}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.menu-btn{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+@media(max-width:820px){
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;gap:0;background:var(--bg);
+    border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  .nav-links.open{max-height:340px}
+  .nav-links li{border-top:1px solid var(--line)}
+  .nav-links a{display:block;padding:.9rem 1.25rem}
+  .menu-btn{display:inline-block}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(145deg,#123a30 0%,#1f6f5c 55%,#2f8a71 100%);
+  color:#f4f1e8;
+}
+.hero::after{
+  content:"";position:absolute;right:-12vw;top:-18vw;
+  width:48vw;height:48vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(217,138,61,.35),transparent 65%);
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;
+  align-items:center;padding:clamp(2.6rem,7vw,5rem) 0;
+}
+.hero h1{
+  font-size:clamp(2rem,5.2vw,3.4rem);
+  font-weight:800;margin-bottom:1rem;color:#fff;
+  text-shadow:0 2px 18px rgba(0,0,0,.18);
+}
+.hero p{color:#dbe8e2;font-size:larger;max-width:34rem}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem}
+.badge{
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);
+  border-radius:999px;padding:.32rem .85rem;font-size:.82rem;color:#f2f7f4;
+}
+.hero-figure{
+  border-radius:22px;overflow:hidden;
+  box-shadow:0 26px 60px rgba(0,0,0,.35);
+  border:6px solid rgba(255,255,255,.12);
+}
+@media(max-width:860px){
+  .hero-inner{grid-template-columns:1fr;padding:2.2rem 0 2.8rem}
+}
+
+/* ---------- generic grid ---------- */
+.grid{display:grid;gap:1.3rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:980px){
+  .g3,.g4{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:620px){
+  .g3,.g2,.g4{grid-template-columns:1fr}
+}
+
+.card{
+  background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(28,37,33,.12);border-color:#c9d8d1}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.15rem 1.3rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.card-tag{
+  align-self:flex-start;font-size:.72rem;font-weight:700;letter-spacing:.08em;
+  color:var(--brand-dark);background:var(--accent-soft);
+  padding:.18rem .6rem;border-radius:999px;
+}
+.card p{font-size:.93rem;margin-bottom:0}
+
+/* ---------- intro / stats ---------- */
+.intro-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+@media(max-width:860px){.intro-grid{grid-template-columns:1fr}}
+.intro-figure{border-radius:20px;overflow:hidden;box-shadow:0 16px 40px rgba(28,37,33,.14)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:1rem;text-align:center;
+}
+.stat b{display:block;font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand-dark)}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+
+/* ---------- filter bar ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  margin-bottom:1.6rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:0;
+  padding:.62rem .9rem;border-radius:10px;
+  border:1px solid var(--line);background:#fff;
+  font-size:.95rem;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,92,.18)}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem .95rem;font-size:.85rem;cursor:pointer;color:var(--ink-soft);
+  transition:all .2s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-hint{
+  grid-column:1/-1;text-align:center;padding:2rem 1rem;
+  color:var(--ink-soft);border:1px dashed var(--line);border-radius:14px;
+}
+
+/* ---------- editorial list ---------- */
+.news-list{display:flex;flex-direction:column;gap:.9rem}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:1rem 1.15rem;display:flex;gap:1rem;align-items:flex-start;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#bcd3c9;box-shadow:0 10px 26px rgba(28,37,33,.08)}
+.news-date{
+  flex:none;font-size:.8rem;font-weight:700;color:var(--accent);
+  min-width:4.6rem;padding-top:.15rem;
+}
+.news-item h3{font-size:1.03rem;margin-bottom:.2rem}
+.news-item p{font-size:.9rem;margin-bottom:0}
+@media(max-width:560px){
+  .news-item{flex-direction:column;gap:.35rem}
+}
+
+/* ---------- FAQ ---------- */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:var(--card);margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .plus{transition:transform .28s;color:var(--accent);font-size:1.2rem;flex:none}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 1.15rem 1rem;margin:0;font-size:.93rem}
+
+/* ---------- actions ---------- */
+.action-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border:1px solid transparent;border-radius:10px;
+  padding:.6rem 1.1rem;font-size:.9rem;font-weight:700;cursor:pointer;
+  background:var(--brand);color:#fff;transition:background .2s,transform .2s;
+}
+.btn:hover{background:var(--brand-dark);transform:translateY(-1px)}
+.btn.ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn.ghost:hover{background:var(--accent-soft)}
+.btn.liked{background:#c04a2b}
+.btn.saved{background:var(--accent)}
+
+/* ---------- footer ---------- */
+footer{background:#10241e;color:#c4d4cc;padding:3rem 0 2rem;margin-top:0}
+footer h2{color:#fff;font-size:1.2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+@media(max-width:760px){.foot-grid{grid-template-columns:1fr}}
+footer p{color:#9fb5ab;font-size:.9rem}
+footer ul{list-style:none;display:flex;flex-direction:column;gap:.5rem;font-size:.9rem}
+footer a{color:#c4d4cc}
+footer a:hover{color:var(--accent)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  font-size:.82rem;color:#8aa297;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* ---------- back to top ---------- */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.15rem;
+  box-shadow:0 8px 20px rgba(19,75,62,.35);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-2px)}
+
+/* ---------- toast ---------- */
+#toast{
+  position:fixed;left:50%;bottom:5.2rem;transform:translate(-50%,20px);
+  background:#10241e;color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;
+  box-shadow:0 10px 24px rgba(0,0,0,.28);max-width:90vw;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="bbc顶级媚黑 首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      bbc顶级媚黑
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">品牌简介</a></li>
+        <li><a href="#studio">黑胶空间</a></li>
+        <li><a href="#selection">唱片精选</a></li>
+        <li><a href="#journal">文化观察</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">☰ 目录</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="heroTitle">bbc顶级媚黑</h1>
+        <p>一个把黑胶唱片、黑人音乐文化与城市慢生活揉在一起的生活方式品牌。我们搜集声音、整理故事、经营空间，让每一次落针都成为可被记住的日常。</p>
+        <div class="hero-badges">
+          <span class="badge">黑胶选品</span>
+          <span class="badge">爵士与灵魂乐</span>
+          <span class="badge">线下听音空间</span>
+          <span class="badge">城市文化观察</span>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1461360370896-922624d12aa1?auto=format&fit=crop&w=900&q=70" alt="黑胶唱机上的唱片正在旋转，暖色灯光下的听音角落" loading="eager" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="intro-grid">
+        <div>
+          <span class="eyebrow">About the Brand</span>
+          <h2 id="aboutTitle">bbc顶级媚黑：把声音做成一种生活方式</h2>
+          <p>bbc顶级媚黑最初只是一间藏在老街二层的唱片小铺。创始人从一批上世纪七十年代的黑人音乐唱片开始，慢慢把爵士、灵魂乐、放克与当代黑人流行音乐串成一条清晰的听觉线索。</p>
+          <p>我们相信，唱片不是货架上的陈列品，而是可以被反复打开的生活片段。于是品牌逐渐生长出三条线索：唱片选品、线下听音空间、以及以黑人音乐文化为底色的内容观察。三者互相支撑，形成今天 bbc顶级媚黑 的样子。</p>
+          <p>在城市节奏越来越快的当下，我们更愿意做一件慢一点的事——让一张唱片完整地转完一面，让一段旋律把人和人重新连接起来。</p>
+          <div class="stats">
+            <div class="stat"><b>3,200+</b><span>在库黑胶唱片</span></div>
+            <div class="stat"><b>46 场</b><span>年度听音沙龙</span></div>
+            <div class="stat"><b>12 年</b><span>持续选品经验</span></div>
+          </div>
+        </div>
+        <figure class="intro-figure">
+          <img src="https://images.unsplash.com/photo-1483412033650-1015ddeb83d1?auto=format&fit=crop&w=800&q=70" alt="木质货架上成排摆放的黑胶唱片，灯光柔和" loading="lazy" width="800" height="600">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- STUDIO -->
+  <section class="section" id="studio" aria-labelledby="studioTitle">
+    <div class="wrap">
+      <span class="eyebrow">Listening Space</span>
+      <h2 id="studioTitle">黑胶空间：一间可以坐下来慢慢听的房间</h2>
+      <p>bbc顶级媚黑 的听音空间位于城市老区的转角，保留了原本的水磨石地面与高窗。我们刻意没有做过度装修，只放了两组书架、一台唱机、几把坐得住的椅子，让空间本身保持安静。</p>
+      <div class="grid g3" style="margin-top:1.4rem">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=700&q=70" alt="听音空间内的落地音箱与黑胶唱机组合" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="card-tag">空间</span>
+            <h3>主听音区</h3>
+            <p>约四十平方米的开放式听音区，每周三晚固定开放自由聆听，唱机与耳机均可使用。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=700&q=70" alt="唱片墙与分类标签，便于按流派检索黑胶" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="card-tag">选品</span>
+            <h3>唱片墙</h3>
+            <p>按流派与年代分区，从灵魂乐到现代爵士，全部唱片可现场试听后再决定是否入手。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=700&q=70" alt="小型沙龙现场，人们围坐交流音乐" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="card-tag">活动</span>
+            <h3>月度沙龙</h3>
+            <p>每月一次的主题沙龙，围绕一张唱片展开讨论，邀请乐评人与收藏者分享背后的故事。</p>
+          </div>
+        </article>
+      </div>
+      <div class="action-row">
+        <button class="btn" id="likeBtn" aria-pressed="false">♡ 喜欢这个空间 <span id="likeCount">128</span></button>
+        <button class="btn ghost" id="saveBtn" aria-pressed="false">☆ 收藏页面</button>
+        <button class="btn ghost" id="copyBtn">🔗 复制链接</button>
+        <button class="btn ghost" id="shareBtn">↗ 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SELECTION -->
+  <section class="section" id="selection" aria-labelledby="selectionTitle">
+    <div class="wrap">
+      <span class="eyebrow">Record Selection</span>
+      <h2 id="selectionTitle">唱片精选：按你此刻的心情挑一张</h2>
+      <p>bbc顶级媚黑 的选品逻辑并不追求稀有，而是追求"此刻适合被听见"。你可以用下面的筛选器，按流派快速找到想试听的那一张。</p>
+
+      <div class="filter-bar" role="search" aria-label="唱片筛选">
+        <input type="search" id="recSearch" placeholder="搜索唱片名称或乐手，例如：灵魂乐 / 爵士" aria-label="搜索唱片">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="soul">灵魂乐</button>
+        <button class="chip" data-filter="jazz">爵士</button>
+        <button class="chip" data-filter="funk">放克</button>
+      </div>
+
+      <div class="grid g4" id="recGrid">
+        <article class="card" data-cat="soul" data-key="灵魂乐 深夜 女声">
+          <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=600&q=70" alt="灵魂乐黑胶唱片封面平铺展示" loading="lazy" width="600" height="380">
+          <div class="card-body">
+            <span class="card-tag">灵魂乐</span>
+            <h3>深夜女声</h3>
+            <p>适合一个人待着的夜晚，人声厚实，编曲克制。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="jazz" data-key="爵士 钢琴 午后">
+          <img src="https://images.unsplash.com/photo-1415201364774-f6f0bb35f28f?auto=format&fit=crop&w=600&q=70" alt="爵士钢琴手在录音室演奏的现场照片" loading="lazy" width="600" height="380">
+          <div class="card-body">
+            <span class="card-tag">爵士</span>
+            <h3>午后钢琴</h3>
+            <p>明亮而松弛的钢琴三重奏，适合边工作边听。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="funk" data-key="放克 节奏 律动">
+          <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=600&q=70" alt="放克乐队在舞台上演奏，节奏感强烈" loading="lazy" width="600" height="380">
+          <div class="card-body">
+            <span class="card-tag">放克</span>
+            <h3>律动骨架</h3>
+            <p>贝斯线扎实，鼓点利落，是打开周末的正确方式。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="soul" data-key="灵魂乐 合唱 现场">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=600&q=70" alt="合唱团体现场演出，观众举灯互动" loading="lazy" width="600" height="380">
+          <div class="card-body">
+            <span class="card-tag">灵魂乐</span>
+            <h3>合唱现场</h3>
+            <p>录制于小型教堂的现场，人声层次清晰，空间感很好。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="jazz" data-key="爵士 萨克斯 深夜">
+          <img src="https://images.unsplash.com/photo-1511192336575-5a79af67a629?auto=format&fit=crop&w=600&q=70" alt="萨克斯风特写，背景是暗色舞台灯光" loading="lazy" width="600" height="380">
+          <div class="card-body">
+            <span class="card-tag">爵士</span>
+            <h3>萨克斯独白</h3>
+            <p>几乎只有一把萨克斯，适合把房间灯关掉再放。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="funk" data-key="放克 鼓 舞池">
+          <img src="https://images.unsplash.com/photo-1571330735066-03aaa9429d89?auto=format&fit=crop&w=600&q=70" alt="鼓手演奏特写，现场气氛热烈" loading="lazy" width="600" height="380">
+          <div class="card-body">
+            <span class="card-tag">放克</span>
+            <h3>鼓点切片</h3>
+            <p>采样友好的鼓组段落，做混音的朋友会喜欢。</p>
+          </div>
+        </article>
+        <div class="empty-hint" id="recEmpty" hidden>没有找到匹配的唱片，换个关键词试试。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section class="section" id="journal" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <span class="eyebrow">Culture Journal</span>
+      <h2 id="journalTitle">文化观察：记录黑胶周围正在发生的事</h2>
+      <p>除了唱片本身，bbc顶级媚黑 也在持续记录与黑人音乐文化有关的人物、场所与生活片段。以下是最近的条目。</p>
+      <div class="news-list" style="margin-top:1.4rem">
+        <article class="news-item">
+          <span class="news-date">2026.11.28</span>
+          <div>
+            <h3>一间老唱片店的第二次开张</h3>
+            <p>城市东侧的老唱片店在停业两年后重新开门，店主保留了原有的木质柜台，只换了唱机与座椅。我们去看了一次，聊了聊为什么还要卖黑胶。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026.11.16</span>
+          <div>
+            <h3>从磁带回到黑胶：一代人的听觉路径</h3>
+            <p>很多年轻听众并不是从收音机开始接触黑人音乐，而是从流媒体推荐，再一路回溯到唱片。这条路径让线下听音空间有了新的意义。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026.10.30</span>
+          <div>
+            <h3>当放克进入日常：一段贝斯线的城市生活</h3>
+            <p>我们把一段经典放克贝斯线放进了三处不同的城市场景：地铁、菜市场、黄昏的天台。声音在不同空间里会产生完全不同的质感。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026.10.12</span>
+          <div>
+            <h3>月度沙龙回顾：关于现场与录音的差别</h3>
+            <p>本月的沙龙围绕"现场与录音"展开。参与者带来同一首歌的现场版与录音室版，讨论哪些细节只有在黑胶上才听得见。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <span class="eyebrow">FAQ</span>
+      <h2 id="faqTitle">常见问答</h2>
+      <div style="margin-top:1.2rem">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">第一次去听音空间需要注意什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要预约，直接到店即可。空间内提供唱机与耳机，试听前请先将音量归零。唱片可以自由取阅，取放时请托住唱片边缘，避免触碰声槽。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">bbc顶级媚黑 的唱片可以购买吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。空间内大部分唱片均可现场试听后购买，部分仅供现场聆听的藏片会有单独标识。选品每两周更新一次，具体以现场为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参加月度沙龙？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>每月沙龙信息会提前一周发布，可通过页面底部的联系方式报名。每场人数控制在二十人以内，以便每个人都有发言时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">你们接受唱片捐赠或寄售吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>接受。我们更关注唱片本身的状态与内容，而不是稀有度。建议先联系我们说明大致品类与数量，再安排时间当面查看。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <span class="eyebrow">Contact</span>
+      <h2 id="contactTitle">与我们聊聊音乐</h2>
+      <p>无论你是想找一张记不清名字的唱片，还是想参与一次沙龙，都可以从下面任意一种方式开始。</p>
+      <div class="grid g3" style="margin-top:1.3rem">
+        <div class="card"><div class="card-body"><h3>到店</h3><p>老城区转角二层，周三至周日 13:00–21:00。建议周三晚来，正好赶上自由聆听。</p></div></div>
+        <div class="card"><div class="card-body"><h3>来信</h3><p>写下你正在找的那张唱片或想聊的话题，我们通常在一到两个工作日内回复。</p></div></div>
+        <div class="card"><div class="card-body"><h3>投稿</h3><p>如果你也写音乐、拍现场、收藏唱片，欢迎把内容发给我们，合适的话会出现在文化观察栏目。</p></div></div>
+      </div>
+      <div class="action-row">
+        <button class="btn" id="submitBtn">✎ 投稿入口</button>
+        <button class="btn ghost" id="reportBtn">⚑ 举报反馈</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h2>bbc顶级媚黑</h2>
+        <p>以黑胶唱片与黑人音乐文化为线索的城市生活方式品牌。选品、听音空间、文化观察，三件事慢慢做。</p>
+      </div>
+      <div>
+        <h2 style="font-size:1rem;margin-bottom:.8rem">页面导航</h2>
+        <ul>
+          <li><a href="#about">品牌简介</a></li>
+          <li><a href="#studio">黑胶空间</a></li>
+          <li><a href="#selection">唱片精选</a></li>
+          <li><a href="#journal">文化观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 style="font-size:1rem;margin-bottom:.8rem">更多</h2>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">联系我们</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 bbc顶级媚黑 · 保留所有权利</span>
+      <span>内容与图片仅用于品牌展示</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "bbc顶级媚黑",
+  "description": "聚焦黑胶唱片与黑人音乐文化的城市生活方式品牌，提供唱片选品、线下听音空间与文化观察内容。",
+  "foundingDate": "2014",
+  "areaServed": "城市老城区及周边",
+  "knowsAbout": ["黑胶唱片", "灵魂乐", "爵士乐", "放克音乐", "听觉文化"]
+}
+</script>
+
+<script>
+(function(){
+  var toastTimer;
+  function toast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){t.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn=document.getElementById('menuBtn');
+  var navLinks=document.getElementById('navLinks');
+  menuBtn.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  likeBtn.addEventListener('click',function(){
+    var liked=likeBtn.classList.toggle('liked');
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    var n=parseInt(likeCount.textContent,10);
+    likeCount.textContent=liked?n+1:n-1;
+    likeBtn.firstChild.nodeValue=liked?'♥ 已喜欢 ':'♡ 喜欢这个空间 ';
+    toast(liked?'已记录你的喜欢':'已取消喜欢');
+  });
+
+  /* 收藏 */
+  var saveBtn=document.getElementById('saveBtn');
+  saveBtn.addEventListener('click',function(){
+    var saved=saveBtn.classList.toggle('saved');
+    saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+    saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏页面';
+    toast(saved?'页面已收藏':'已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制');},function(){toast('复制失败，请手动复制地址栏');});
+    }else{
+      toast('链接已准备：'+url);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    toast('分享提示：把页面链接发给你想一起听歌的朋友');
+  });
+
+  /* 投稿入口弹窗 */
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    toast('投稿入口：请将文字与音频说明发送至品牌来信邮箱');
+  });
+
+  /* 举报反馈 */
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    var ok=window.confirm('确认提交举报反馈？我们会尽快核实。');
+    toast(ok?'举报反馈已提交':'已取消举报');
+  });
+
+  /* 唱片筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#recGrid .card');
+  var search=document.getElementById('recSearch');
+  var empty=document.getElementById('recEmpty');
+  var current='all';
+
+  function applyFilter(){
+    var kw=(search.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(c){
+      var matchCat=current==='all'||c.dataset.cat===current;
+      var key=(c.dataset.key+' '+c.textContent).toLowerCase();
+      var matchKw=!kw||key.indexOf(kw)>-1;
+      var show=matchCat&&matchKw;
+      c.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    empty.hidden=visible>0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      chip.classList.add('active');
+      current=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var opened=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',opened?'true':'false');
+      a.style.maxHeight=opened?a.scrollHeight+'px':'0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
